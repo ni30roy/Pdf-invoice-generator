@@ -1,0 +1,9 @@
+com\pdf_invoice_generator\demo\model\Dealer.class
+com\pdf_invoice_generator\demo\service\InvoiceService.class
+com\pdf_invoice_generator\demo\controller\InvoiceController.class
+com\pdf_invoice_generator\demo\pdf\QrCodeUtil.class
+com\pdf_invoice_generator\demo\InvoicePdfApplication.class
+com\pdf_invoice_generator\demo\model\InvoiceRequest.class
+com\pdf_invoice_generator\demo\model\Vehicle.class
+com\pdf_invoice_generator\demo\pdf\InvoicePdfGenerator.class
+com\pdf_invoice_generator\demo\repo\InMemoryData.class
